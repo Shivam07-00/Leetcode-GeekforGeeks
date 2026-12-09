@@ -39,8 +39,8 @@ Explanation: Since the list has two middle nodes with values 3 and 4, we return 
 
 **Language:** Java  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 42 MB (beats 92.98%)  
-**Submitted:** 2026-12-09T19:11:48.826Z  
+**Memory:** 42.5 MB (beats 41.22%)  
+**Submitted:** 2026-12-09T19:20:33.922Z  
 
 ```java
 /**
@@ -55,17 +55,27 @@ Explanation: Since the list has two middle nodes with values 3 and 4, we return 
  */
 class Solution {
     public ListNode middleNode(ListNode head) {
-        int length = 0;
-        ListNode temp = head;
-        while(temp!=null){
-            length++;
-            temp = temp.next;
+        ListNode slow = head;
+        ListNode fast = head;
+        
+        while(fast!=null && fast.next!=null){
+            slow = slow.next;
+            fast = fast.next.next;
         }
-        temp = head;
-        for(int i=1;i<=length/2;i++){
-            temp = temp.next;
-        }
-        return temp;        
+        return slow;
+
+
+        // int length = 0;
+        // ListNode temp = head;
+        // while(temp!=null){
+        //     length++;
+        //     temp = temp.next;
+        // }
+        // temp = head;
+        // for(int i=1;i<=length/2;i++){
+        //     temp = temp.next;
+        // }
+        // return temp;        
     }
 }
 ```
