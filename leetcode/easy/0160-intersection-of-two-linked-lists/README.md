@@ -77,9 +77,9 @@ Explanation: The two lists do not intersect, so return null.
 ## Solution
 
 **Language:** Java  
-**Runtime:** 0 ms  
-**Memory:** 42 MB  
-**Submitted:** 2026-12-10T12:50:50.198Z  
+**Runtime:** 1 ms (beats 99.95%)  
+**Memory:** 51.7 MB (beats 98.67%)  
+**Submitted:** 2026-12-10T13:02:20.992Z  
 
 ```java
 /**
@@ -116,7 +116,7 @@ public class Solution {
             }
         }
         else if(c2>c1){
-            for(int i=1;i<-(c2-c1);i++){
+            for(int i=1;i<=(c2-c1);i++){
                 temp2 = temp2.next;
             }
         }
