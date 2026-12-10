@@ -32,7 +32,7 @@ public class Solution {
             }
         }
         else if(c2>c1){
-            for(int i=1;i<-(c2-c1);i++){
+            for(int i=1;i<=(c2-c1);i++){
                 temp2 = temp2.next;
             }
         }
